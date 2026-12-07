@@ -1,0 +1,57 @@
+{
+  "name": "fmt-precision",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript utility library for locale-aware numeric, currency, and percentage formatting, safe input parsing, clamping, and deterministic math.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "formatting",
+    "currency",
+    "numbers",
+    "percentage",
+    "parsing",
+    "clamp",
+    "typescript",
+    "zero-dependency"
+  ],
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build && tsc -p tsconfig.lib.json",
+    "build:lib": "rm -rf dist && tsc -p tsconfig.lib.json",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build:lib",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0"
+  }
+}

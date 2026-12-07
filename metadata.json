@@ -1,0 +1,6 @@
+{
+  "name": "fmt-precision",
+  "description": "Zero-dependency TypeScript utility library for locale-aware numeric, currency, and percentage formatting, safe input parsing, clamping, and deterministic math.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
